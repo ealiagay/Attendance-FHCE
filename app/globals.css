@@ -1,0 +1,138 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Calypso Palette - Light Mode */
+  --background: #f8fafc;
+  --foreground: #003b51;
+  --card: #ffffff;
+  --card-foreground: #003b51;
+  --popover: #ffffff;
+  --popover-foreground: #003b51;
+  --primary: #007392;
+  --primary-foreground: #ffffff;
+  --secondary: #e8fffe;
+  --secondary-foreground: #003b51;
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
+  --accent: #007392;
+  --accent-foreground: #ffffff;
+  --destructive: #dc2626;
+  --destructive-foreground: #fecaca;
+  --border: #e2e8f0;
+  --input: #ffffff;
+  --ring: #007392;
+  --chart-1: #007392;
+  --chart-2: #16a34a;
+  --chart-3: #f97316;
+  --chart-4: #3b82f6;
+  --chart-5: #8b5cf6;
+  --radius: 1rem;
+  --sidebar: #003b51;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #007392;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e8fffe;
+  --sidebar-accent-foreground: #003b51;
+  --sidebar-border: #1e40af;
+  --sidebar-ring: #007392;
+  /* Status Colors */
+  --status-complete: #16a34a;
+  --status-delay: #f97316;
+  --status-absent: #dc2626;
+  --status-justified: #3b82f6;
+}
+
+.dark {
+  /* Calypso Dark Mode */
+  --background: #003b51;
+  --foreground: #ffffff;
+  --card: #055974;
+  --card-foreground: #ffffff;
+  --popover: #055974;
+  --popover-foreground: #ffffff;
+  --primary: #00fbff;
+  --primary-foreground: #003b51;
+  --secondary: #1a7a9e;
+  --secondary-foreground: #ffffff;
+  --muted: #1a7a9e;
+  --muted-foreground: #a0c4d4;
+  --accent: #00fbff;
+  --accent-foreground: #003b51;
+  --destructive: #ff6b6b;
+  --destructive-foreground: #003b51;
+  --border: #1a7a9e;
+  --input: #055974;
+  --ring: #00fbff;
+  --chart-1: #00fbff;
+  --chart-2: #16a34a;
+  --chart-3: #f97316;
+  --chart-4: #3b82f6;
+  --chart-5: #8b5cf6;
+  --radius: 1rem;
+  --sidebar: #003b51;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #00fbff;
+  --sidebar-primary-foreground: #003b51;
+  --sidebar-accent: #1a7a9e;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #1a7a9e;
+  --sidebar-ring: #00fbff;
+  /* Status Colors */
+  --status-complete: #16a34a;
+  --status-delay: #f97316;
+  --status-absent: #ff6b6b;
+  --status-justified: #3b82f6;
+}
+
+@theme inline {
+  --font-sans: 'Geist', 'Geist Fallback';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
